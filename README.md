@@ -23,7 +23,3 @@ Example
 
 - Input: `HELLO WORLD`
 - Output (example): `EDAHHK SKNH/` (offset varies because it's chosen randomly)
-
-License
-
-- MIT-like: use as you wish.
